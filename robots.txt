@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mooh-amine.github.io/my-portfolio/sitemap.xml
